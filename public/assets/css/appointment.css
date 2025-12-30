@@ -1,0 +1,190 @@
+
+  /*============================  SERVICES CATEGORY ===================================== */
+
+  .category_li_active{
+    background-color: lightgray!important;
+  }
+
+
+  #category_li li{
+    padding: 10px 10px;
+  }
+
+  .sidebar ul li{
+      list-style-type: none;
+  }
+
+  /*============================  SERVICES CATEGORY ENDS ===================================== */
+  .services-loader{
+    position: absolute;
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    Z-index:1;
+    width: 100%;
+    height: 100%;
+    background: #fff;
+  }
+
+  /*============================  SERVICES SUB CATEGORY ===================================== */
+
+#services li{
+ list-style-type: none;
+ padding: 10px 10px;
+}
+
+.search__addon_service  i.icon-checked::before, .services_addons i.addon-icon-checked::before{
+  content: "\f00c";
+  color: #fff;
+  font-family: 'FontAwesome';
+  font-style: normal;
+  speak: none;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.search__addon_service i, .services_addons i{
+  border: 1px solid #626466;
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  border-radius: 100%;
+  margin-left: 15px;
+  vertical-align: middle;
+  line-height: 22px;
+  text-align: center;
+}
+
+.search__addon_service:hover i, .services_addons:hover i{
+  background-color: #ffc20c;
+}
+
+.search__addon_service input,  .services_addons input{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}
+
+
+/*============================  SERVICES SUB CATEGORY ENDS ===================================== */
+
+/* =========================== LOADER START ============================ */
+
+
+
+.loader7, .loader6 , .spa_time_loader{
+  display:inline-block;
+  width: 20px;
+	height:20px;
+	border-left: 2px solid transparent;
+	border-right: 2px solid transparent;
+	border-bottom: 2px solid #D24D57;
+  border-top: 2px solid #D24D57;
+  -webkit-animation: loader6 1.8s ease-in-out infinite alternate;
+  animation: loader6 1.8s ease-in-out infinite alternate;
+  
+}
+
+.loader7:before, .loader6:before, .spa_time_loader:before {
+  content: " ";
+  position: absolute;
+  z-index: -1;
+  top: 5px;
+  left: 0px;
+  right: 0px;
+  bottom: 5px;
+  border-left: 2px solid #D24D57;
+  border-right: 2px solid #D24D57;
+}
+
+@keyframes loader6 {
+   from {transform: rotate(0deg);}
+   to {transform: rotate(720deg);}
+}
+@-webkit-keyframes loader6 {
+   from {-webkit-transform: rotate(0deg);}
+   to {-webkit-transform: rotate(720deg);}
+}
+
+.spa_time {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  max-height: 300px;
+  position: relative;
+}
+
+/* @keyframes loader7 {
+   from {transform: rotate(0deg);}
+   to {transform: rotate(720deg);}
+}
+@-webkit-keyframes loader7 {
+   from {-webkit-transform: rotate(0deg);}
+   to {-webkit-transform: rotate(720deg);}
+} */
+
+/* =========================== LOADER START ENDS ============================ */
+
+/* =========================== DATE TIME AND SERVICES ================================ */
+
+.select_date_time {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  background-color: #F0EBCE;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.ui-timepicker-container{
+
+  top: 254px !important;
+  left: 450px!important;
+  height: 211px!important;
+  width: 466px!important;
+  z-index: 9999!important;
+  cursor: default!important;
+  position: absolute;
+
+}
+.services-counter{
+  background: #fff;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+}
+
+.ui-timepicker-standard a {
+  border: 0px!important;
+  color: #000;
+  display: block;
+  padding: .2em .4em;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.ui-timepicker-standard a:hover {
+  border: 0px;
+  color: #000;
+  display: block;
+  padding: .2em .4em;
+  text-decoration: none;
+  background-color: #F0EBCE;
+}
+
+
+/* .appointment-modal{
+  width: 600px!important;
+} */
+
+/* =========================== DATE TIME AND SERVICES ENDS ================================ */
